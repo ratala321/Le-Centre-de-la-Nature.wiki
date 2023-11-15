@@ -1,0 +1,2 @@
+plan_village.png filter=lfs diff=lfs merge=lfs -text
+images_references.pur filter=lfs diff=lfs merge=lfs -text
