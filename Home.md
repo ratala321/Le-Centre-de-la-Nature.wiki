@@ -1,6 +1,5 @@
-# Le Centre de la Nature
+# Documentation du Centre de la Nature
 
-## Jeu de ferme 3d centré autour des animaux
+## Que peut-on retrouver ?
 
-Dans un monde délaissé par les humains, les animaux prennent le flambeau et occupent le rôle de "leur" humain dans la société.
-
+* La documentation liée à la [**pré-production**](pre_production.md)
