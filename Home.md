@@ -8,7 +8,7 @@
 
 Certaines images de documentation sont conçues avec [Excalidraw](https://excalidraw.com/).
 
-Excalidraw peut être directement utilisé dans le navigateur web.
+`Excalidraw` peut être directement utilisé dans le navigateur web.
 
 Pour utiliser `Excalidraw` hors ligne :
 
